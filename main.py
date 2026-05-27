@@ -1,8 +1,8 @@
 from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = "YOUR_TOKEN_HERE"          # Will be replaced by Environment Variable
-YOUR_USER_ID = 123456789           # Will be replaced by Environment Variable
+TOKEN = "8971158347:AAEIV6g21tDjMzFi5gQYvpPqbxjXTzEIasI"          # Will be replaced by Environment Variable
+YOUR_USER_ID = 1590800742           # Will be replaced by Environment Variable
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("✅ Hello! I'm FinarcCapital Bot.\nSend me any message.")
